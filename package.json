@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TrustATree/xenwriting.com.git"
+    "url": "git+https://github.com/xenwriting/xenwriting-web.git"
   },
   "keywords": [],
   "author": "TreeXen/TrustATree, Charl1e39, and GitHub contributors",
   "license": "Custom, read LICENSE.md",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/TrustATree/xenwriting.com/issues"
+    "url": "https://github.com/xenwriting/xenwriting-web/issues"
   },
-  "homepage": "https://github.com/TrustATree/xenwriting.com#readme",
+  "homepage": "https://github.com/xenwriting/xenwriting-web#readme",
   "devDependencies": {
     "markdown-it-container": "^4.0.0",
     "vitepress": "^1.6.4"
