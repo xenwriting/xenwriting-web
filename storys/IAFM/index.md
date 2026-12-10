@@ -1,6 +1,6 @@
 # I'm a Fucking Masochist by Xen
 
-:::
+::: warning
 
 # Trigger Warning!!
 
