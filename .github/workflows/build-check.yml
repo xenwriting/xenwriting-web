@@ -23,3 +23,6 @@ jobs:
 
       - name: Build with VitePress
         run: npx vitepress build storys
+
+      - name: Check index.html files exist
+        run: node scripts/check-index-pages.mjs

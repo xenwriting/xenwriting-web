@@ -4,7 +4,9 @@
   "description": "Source code for the xenwriting.com website",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "vitepress build storys",
+    "check:index": "node scripts/check-index-pages.mjs",
+    "test":"echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
