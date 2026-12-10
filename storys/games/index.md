@@ -28,7 +28,7 @@ import Gravity_Goblin from '../components/Gravity_Goblin.vue'
   </ClientOnly>
 
 ### Tetris
-<iframe src="/games/tetris.html" title="Xen Tetris" width="560" height="680" style="border: 0; max-width: 100%;" ></iframe>
+<iframe src="/tetris.html" title="Xen Tetris" width="560" height="680" style="border: 0; max-width: 100%;" ></iframe>
 
 ## Update Log
 
