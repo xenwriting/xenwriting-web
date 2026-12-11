@@ -4,6 +4,8 @@ title: "TreeXen's Stories"
 hero:
   text: "TreeXen's Stories"
   tagline: "Stories written by TreeXen"
+  image:
+    src: "/img/moustache.png"
 ---
 
 <script setup>
