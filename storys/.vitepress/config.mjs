@@ -16,7 +16,7 @@ export default defineConfig({
     search: { provider: 'local' },
     socialLinks: [
       { icon: 'discord', link: 'https://discord.com/invite/et2Yyyn62p' },
-      { icon: 'github', link: 'https://github.com/TrustATree/xenwriting.com' }
+      { icon: 'github', link: 'https://github.com/xenwriting/xenwriting-web' }
     ],
     nav: [
   { text: 'Home/Introduction', link: '/' },
@@ -71,7 +71,7 @@ export default defineConfig({
     },
     footer: {
       items: [
-        { text: 'Source Code', link: 'https://github.com/TrustATree/xenwriting.com' },
+        { text: 'Source Code', link: 'https://github.com/xenwriting/xenwriting-web' },
         { text: 'Discord', link: 'https://discord.com/invite/et2Yyyn62p' }
         ],
       copyright: 'Copyright © 2026 TreeXen and Contributors'
