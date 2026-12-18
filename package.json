@@ -4,9 +4,10 @@
   "description": "Source code for the xenwriting.com website",
   "main": "index.js",
   "scripts": {
+    "start": "vitepress dev storys",
     "build": "vitepress build storys",
     "check:index": "node scripts/check-index-pages.mjs",
-    "test":"echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
@@ -14,7 +15,7 @@
   },
   "keywords": [],
   "author": "TreeXen/TrustATree, Charl1e39, and GitHub contributors",
-  "license": "Custom, read LICENSE.md",
+  "license": "CC BY-NC-SA 4.0",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/xenwriting/xenwriting-web/issues"
