@@ -6,7 +6,53 @@ import { getStoryUpdates } from './story-updates.mjs'
 export default defineConfig({
   title: "Xen Writing",
   description: "Stories written by TreeXen (+ more)",
-  head: [['link', { rel: 'icon', href: '/favicon.ico' }]],
+  head: [
+    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    // MathJax config: $$...$$ for display math only.
+    // inlineMath is empty so $...$ (used for money amounts) is NOT treated as math.
+    [
+      'script',
+      {},
+      `window.MathJax = {
+        tex: {
+          inlineMath: [],
+          displayMath: [['$$', '$$']],
+          processEscapes: false,
+        },
+      };`,
+    ],
+    [
+      'script',
+      {
+        src: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+        defer: true,
+      },
+    ],
+    // Re-typeset MathJax on VitePress client-side navigation.
+    [
+      'script',
+      { defer: true },
+      `(function () {
+        var typesetting = false
+        var observer = new MutationObserver(function () {
+          if (typesetting || !window.MathJax || !window.MathJax.typesetPromise) return
+          typesetting = true
+          observer.disconnect()
+          window.MathJax.typesetPromise().then(function () {
+            observer.observe(document.body, { childList: true, subtree: true })
+            typesetting = false
+          })
+        })
+        var check = setInterval(function () {
+          if (window.MathJax && window.MathJax.typesetPromise) {
+            clearInterval(check)
+            observer.observe(document.body, { childList: true, subtree: true })
+            window.MathJax.typesetPromise()
+          }
+        }, 50)
+      })();`,
+    ],
+  ],
   sitemap: {
     hostname: 'https://xenwriting.com'
   },
@@ -38,7 +84,8 @@ export default defineConfig({
         text: 'Stories by others',
         items: [
           { text: 'Onaduruun', link: '/onaduruun'},
-          { text: 'Minecraft: The Quest To Revive _____', link: '/The Quest To Revive'}
+          { text: 'Minecraft: The Quest To Revive _____', link: '/The Quest To Revive'},
+          { text: 'Hatenals SCPs', link: '/hatenals-SCPs'}
 
         ]
       }
@@ -61,7 +108,8 @@ export default defineConfig({
         text: 'Stories by others',
         items: [
           { text: 'Onaduruun', link: '/onaduruun'},
-          { text: 'Minecraft: The Quest To Revive _____', link: '/The Quest To Revive'}
+          { text: 'Minecraft: The Quest To Revive _____', link: '/The Quest To Revive'},
+          { text: 'Hatenals SCPs', link: '/hatenals-SCPs'}
         ]
       }
     ],
@@ -76,5 +124,6 @@ export default defineConfig({
         ],
       copyright: 'Copyright © 2026 TreeXen and Contributors'
     }
-  }
+  },
+  markdown: {}
 })

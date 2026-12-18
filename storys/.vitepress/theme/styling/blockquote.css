@@ -1,0 +1,19 @@
+.vp-doc blockquote {
+  border: 1px dotted var(--vp-c-divider);
+  border-left: 1px dotted var(--vp-c-divider);
+  padding: 1rem;
+  margin: 1rem 0;
+  background: var(--vp-c-bg-soft);
+  border-radius: 0;
+}
+
+.vp-doc blockquote p {
+  white-space: pre-line;
+  margin: 0;
+}
+
+/* Spacing between multiple paragraphs */
+.vp-doc blockquote p + p {
+  margin-top: 12px;
+}
+
