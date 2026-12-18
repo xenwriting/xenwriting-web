@@ -1,9 +1,9 @@
 ---
 layout: home
-title: "TreeXen's Stories"
+title: "Xen Writing"
 hero:
-  text: "TreeXen's Stories"
-  tagline: "Stories written by TreeXen"
+  text: "Xen Writing"
+  tagline: "Stories written by TreeXen (+ more)"
 ---
 
 <script setup>
