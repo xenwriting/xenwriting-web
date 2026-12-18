@@ -124,6 +124,5 @@ export default defineConfig({
         ],
       copyright: 'Copyright © 2026 TreeXen and Contributors'
     }
-  },
-  markdown: {}
+  }
 })
