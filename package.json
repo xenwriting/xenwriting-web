@@ -1,5 +1,5 @@
 {
-  "name": "xenwriting.com",
+  "name": "xenwriting-web",
   "version": "1.0.0",
   "description": "Source code for the xenwriting.com website",
   "main": "index.js",
