@@ -6,6 +6,12 @@ import { getStoryUpdates } from './story-updates.mjs'
 export default defineConfig({
   title: "Xen Writing",
   description: "Stories written by TreeXen (+ more)",
+  markdown: {
+    theme: {
+      light: "catppuccin-latte",
+      dark: "catppuccin-mocha"
+    }
+  },
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     // MathJax config: $$...$$ for display math only.

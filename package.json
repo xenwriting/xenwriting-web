@@ -26,6 +26,7 @@
     "vitepress": "^1.6.4"
   },
   "dependencies": {
+    "@catppuccin/vitepress": "^0.1.4",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/vue-fontawesome": "^3.3.3"
