@@ -33,7 +33,7 @@ const funFacts = [
   "Xen is semi-ambidexterous.",
   "Charlie and Hat_nal were in a group chat alone for over a month!",
   "Xen has 100%'d all three 'Class of '09' games",
-  "There are currently 59 lines of code on this page"
+  "There are currently 57 lines of code on this page"
 ]
 
 const fact = ref('')
@@ -54,4 +54,4 @@ Stories are accessible in the top right, by hovering over "Stories by TreeXen" a
 
 [Minesweeper](minesweeper.html)
 
-[Legally Destinct Block Game](tetris.html)
+[Tetris](tetris.html)

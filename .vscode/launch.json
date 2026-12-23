@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "VitePress: dev",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/vitepress/bin/vitepress.js",
+      "args": ["dev", "storys"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+          "pattern": "Local:.*(https?://localhost:[0-9]+\\S*)",
+          "uriFormat": "%s",
+          "action": "openExternally"
+       }
+    },
+    {
+      "name": "VitePress: build",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/vitepress/bin/vitepress.js",
+      "args": ["build", "storys"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
